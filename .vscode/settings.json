@@ -9,5 +9,6 @@
   "jest.autoRun": {
     "watch": false,
     "onSave": "test-file"
-  }
+  },
+  "liveServer.settings.port": 5502
 }
